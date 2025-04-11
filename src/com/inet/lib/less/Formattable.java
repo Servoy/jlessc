@@ -29,7 +29,7 @@ package com.inet.lib.less;
 /**
  * An object that can be print as CSS.
  */
-interface Formattable {
+public interface Formattable {
 
     static final int PROPERTY = 0;
     static final int RULE = 1;

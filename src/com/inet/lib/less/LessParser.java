@@ -43,7 +43,7 @@ import javax.annotation.Nonnull;
 /**
  * The parser of the less stream.
  */
-class LessParser implements FormattableContainer {
+public class LessParser implements FormattableContainer {
 
     private boolean                     strictMath;
 
@@ -81,7 +81,7 @@ class LessParser implements FormattableContainer {
      * 
      * @return the rules
      */
-    List<Formattable> getRules() {
+    public List<Formattable> getRules() {
         return rules;
     }
 
@@ -115,7 +115,7 @@ class LessParser implements FormattableContainer {
      * @throws LessException
      *             if any parsing error occurred
      */
-    void parse( URL baseURL, Reader input, ReaderFactory readerFactory  ) throws MalformedURLException, LessException {
+    public void parse( URL baseURL, Reader input, ReaderFactory readerFactory  ) throws MalformedURLException, LessException {
         this.baseURL = baseURL;
         this.readerFactory = readerFactory;
         this.relativeURL = new URL( "file", null, "" );
@@ -127,7 +127,7 @@ class LessParser implements FormattableContainer {
      * If there are some imports with variables then this will parse after a formatter if available.
      * @param formatter the formatter to evaluate variables
      */
-    void parseLazy( CssFormatter formatter ) {
+    public void parseLazy( CssFormatter formatter ) {
         if( lazyImports != null ) {
             HashMap<String, Expression> vars = variables;
             formatter.addVariables( vars );

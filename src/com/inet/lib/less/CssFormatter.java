@@ -189,7 +189,7 @@ public class CssFormatter implements Cloneable {
      * @param options
      *            some optional options, see constants for details
      */
-    void format( LessParser parser, URL baseURL, ReaderFactory readerFactory, StringBuilder target,  @Nonnull Map<String, String> options ) {
+    public void format( LessParser parser, URL baseURL, ReaderFactory readerFactory, StringBuilder target,  @Nonnull Map<String, String> options ) {
         state.baseURL = baseURL;
         this.readerFactory = readerFactory;
         this.options = options;

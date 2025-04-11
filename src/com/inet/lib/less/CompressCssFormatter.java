@@ -29,14 +29,14 @@ package com.inet.lib.less;
 /**
  * A version of the CssFormatter that produce a compressed output.
  */
-class CompressCssFormatter extends CssFormatter {
+public class CompressCssFormatter extends CssFormatter {
 
     private boolean wasSemicolon;
 
     /**
      * Create an instance.
      */
-    CompressCssFormatter() {
+    public CompressCssFormatter() {
         getFormat().setMinimumIntegerDigits( 0 );
     }
 

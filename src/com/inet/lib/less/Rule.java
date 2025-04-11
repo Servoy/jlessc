@@ -38,7 +38,7 @@ import javax.annotation.Nullable;
 /**
  * A single CSS rule or mixin.
  */
-class Rule extends LessObject implements Formattable, FormattableContainer {
+public class Rule extends LessObject implements Formattable, FormattableContainer {
 
     private static final HashMap<String, Expression> NO_MATCH  = new HashMap<>();
 
