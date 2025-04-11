@@ -484,9 +484,10 @@ public class Rule extends LessObject implements Formattable, FormattableContaine
      */
     @Override
     public String toString() {
-        CssFormatter formatter = new CssFormatter();
+        CssFormatter formatter = new CssFormatter().startBlock(selectors);
         try {
-            appendTo( null, formatter );
+        	appendTo( null, formatter );
+        	formatter.endBlock();
         } catch( Exception ex ) {
             formatter.getOutput();
             formatter.append( ex.toString() );
