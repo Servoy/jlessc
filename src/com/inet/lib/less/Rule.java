@@ -32,6 +32,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Function;
 
 import javax.annotation.Nullable;
 
@@ -428,6 +429,16 @@ public class Rule extends LessObject implements Formattable, FormattableContaine
      */
     String[] getSelectors() {
         return selectors;
+    }
+    
+    public void rewriteSelectors(Function<String, String> function) {
+		for (int i = 0; i < selectors.length; i++) {
+			String selector = selectors[i];
+			String str = function.apply(selector);
+			if (selector != str) {
+				selectors[i] = str;
+			}
+		}
     }
 
     /**
