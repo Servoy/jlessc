@@ -427,7 +427,7 @@ public class Rule extends LessObject implements Formattable, FormattableContaine
      * 
      * @return the selectors
      */
-    String[] getSelectors() {
+    public String[] getSelectors() {
         return selectors;
     }
     
@@ -461,7 +461,7 @@ public class Rule extends LessObject implements Formattable, FormattableContaine
      * get the subrules if there any.
      * @return the rules or an empty list.
      */
-    List<Rule> getSubrules() {
+    public List<Rule> getSubrules() {
         return subrules;
     }
 
