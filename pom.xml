@@ -5,7 +5,7 @@
 	<artifactId>jlessc</artifactId>
 	<groupId>de.inetsoftware</groupId>
 	<packaging>eclipse-plugin</packaging>
-	<version>1.16.0.s1</version>
+	<version>1.16.0.s2</version>
 
 	<prerequisites>
 		<maven>3.9.3</maven>

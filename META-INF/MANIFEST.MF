@@ -4,7 +4,7 @@ Automatic-Module-Name: de.inetsoftware.jlessc
 Bundle-SymbolicName: de.inetsoftware.jlessc
 Export-Package: com.inet.lib.less
 Implementation-Version: 1.8.0.201903051330
-Bundle-Version: 1.16.0.s1
+Bundle-Version: 1.16.0.s2
 Implementation-Vendor: i-net software
 Bundle-ManifestVersion: 2
 Bundle-Name: JLessC
