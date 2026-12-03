@@ -2,6 +2,7 @@
 /build/
 /.gradle/
 /node_modules/
+/target/
 
 # IDE files
 .classpath
