@@ -319,6 +319,10 @@ class FunctionExpression extends Expression {
                 return;
             }
             super.appendTo( formatter );
+        } catch( ParameterOutOfBoundsException ex ) {
+            // a parameter is not a number or colour (for example a var()), continue as CSS function like eval() does
+            type = STRING;
+            appendToCssFunction( formatter );
         } catch ( Throwable th ) {
             throw createException( th );
         }

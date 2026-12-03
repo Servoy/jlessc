@@ -1,0 +1,14 @@
+// A colour function with a var() argument that is passed to a mixin: the mixin parameter is evaluated
+// as a string, so the function must stay a CSS function instead of failing the whole stylesheet.
+// The first call with colours makes the expression a COLOR, the second call with var() must still work.
+.pick(@name, @bg, @fallback) when (iscolor(@bg)) {
+    --@{name}: @bg;
+}
+.pick(@name, @bg, @fallback) when (default()) {
+    --@{name}: @fallback;
+}
+.roles(@surface, @text) {
+    .pick(soft, mix(@text, @surface, 72%), @text);
+}
+b { .roles(#000000, #ffffff); }
+a { .roles(var(--runtime), #ffffff); }
